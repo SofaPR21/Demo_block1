@@ -1,0 +1,7 @@
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\bin\Debug\практика модуля 1.exe.config
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\bin\Debug\практика модуля 1.exe
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\bin\Debug\практика модуля 1.pdb
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\obj\Debug\практика модуля 1.csproj.AssemblyReference.cache
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\obj\Debug\практика модуля 1.csproj.CoreCompileInputs.cache
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\obj\Debug\практика модуля 1.exe
+C:\Users\Sofya\source\repos\экзамен\квалик экзамен\практика модуля 1\практика модуля 1\obj\Debug\практика модуля 1.pdb
